@@ -35,3 +35,4 @@ C:\Users\Mariano123\Downloads\pPortfolio\ApiC#\MinhaAPI\bin\Debug\net10.0\Micros
 C:\Users\Mariano123\Downloads\pPortfolio\ApiC#\MinhaAPI\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
 C:\Users\Mariano123\Downloads\pPortfolio\ApiC#\MinhaAPI\bin\Debug\net10.0\Npgsql.dll
 C:\Users\Mariano123\Downloads\pPortfolio\ApiC#\MinhaAPI\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Mariano123\Downloads\pPortfolio\ApiC#\MinhaAPI\obj\Debug\net10.0\MinhaAPI.sourcelink.json
