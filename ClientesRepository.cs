@@ -36,4 +36,25 @@ public class ClientesRepository
 
         return clientes;
     }
+
+
+
+    public async Task<int> AdicionarCliente(Cliente cliente)
+{
+    await using var conexao = new NpgsqlConnection(_connectionString);
+    await conexao.OpenAsync();
+
+    await using var comando = new NpgsqlCommand(
+        "INSERT INTO clientes (nome, rua, cep) VALUES (@nome, @rua, @cep) RETURNING id",
+        conexao);
+
+    comando.Parameters.AddWithValue("nome", cliente.Nome);
+    comando.Parameters.AddWithValue("rua", cliente.Rua);
+    comando.Parameters.AddWithValue("cep", (object?)cliente.Cep ?? DBNull.Value);
+
+    var novoId = (int)(await comando.ExecuteScalarAsync())!;
+    return novoId;
+}
+
+   
 }

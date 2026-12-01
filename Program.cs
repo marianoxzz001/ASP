@@ -14,6 +14,12 @@ app.MapGet("/", () => {return "working";});
 
 app.MapGet("/clientes", async (ClientesRepository repo) =>await repo.ListarClientes());
 
+ app.MapPost("/clientes", async (Cliente cliente, ClientesRepository repo) =>
+    {
+        await repo.AdicionarCliente(cliente);
+        return Results.Created($"/clientes/{cliente.Id}", cliente);
+    });
+
 
 
 app.MapGet("/produtos", async (IConfiguration config) => {
